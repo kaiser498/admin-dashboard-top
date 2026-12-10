@@ -112,7 +112,7 @@ body {
 }
 
 .sidebar-links,
-.logo-section {
+.logo-section a {
   display: grid;
   grid-template-columns: 1fr 4fr;
   gap: 1.5rem;
@@ -130,4 +130,21 @@ body {
 .logo-text {
   font-size: 2rem;
   font-weight: 800;
+}
+
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  color: oklch(1 0 0);
+}
+
+a:hover {
+  color: oklch(1 0 0 / 50%);
+}
+
+a:active{
+  color: oklch(1 0 0 / 30%);
 }
