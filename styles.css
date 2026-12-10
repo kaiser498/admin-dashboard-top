@@ -34,6 +34,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: "Rubik";
 }
 
 body {
@@ -106,11 +107,27 @@ body {
   mask: url(./imgs/shield-check.svg) no-repeat center / contain;
 }
 
-.sidebar-links {
+.logo {
+  mask: url(./imgs/view-dashboard.svg) no-repeat center / contain;
+}
+
+.sidebar-links,
+.logo-section {
   display: grid;
-  grid-template-columns: 1fr 2fr;
+  grid-template-columns: 1fr 4fr;
   gap: 1.5rem;
   font-size: 1.5rem;
   line-height: 2.5rem;
   align-items: center;
+}
+
+.logo {
+  height: 3rem;
+  width: 3rem;
+  margin-right: -0.5rem;
+}
+
+.logo-text {
+  font-size: 2rem;
+  font-weight: 800;
 }
