@@ -100,3 +100,10 @@ body {
 .privacy-icon {
   mask: url(./imgs/shield-check.svg) no-repeat center / contain;
 }
+
+nav ul li,
+.settings ul li {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1rem;
+}
