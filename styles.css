@@ -56,3 +56,47 @@ body {
   grid-area: 2 / 2 / 3 / 3;
   background-color: oklch(0.8047 0 0 / 50%);
 }
+
+.sidebar-icons {
+  display: inline-block;
+  height: 1rem;
+  width: 1rem;
+  background-color: white;
+}
+
+.home-icon {
+  mask: url(./imgs/home.svg) no-repeat center / contain;
+}
+
+.profile-icon {
+  mask: url(./imgs/card-account-details-outline.svg) no-repeat center /
+    contain;
+}
+
+.messages-icon {
+  mask: url(./imgs/message-reply.svg) no-repeat center / contain;
+}
+
+.history-icon {
+  mask: url(./imgs/clock-time-three.svg) no-repeat center / contain;
+}
+
+.tasks-icon {
+  mask: url(./imgs/file-multiple.svg) no-repeat center / contain;
+}
+
+.communities-icon {
+  mask: url(./imgs/account-group.svg) no-repeat center / contain;
+}
+
+.setting-icon {
+  mask: url(./imgs/cog.svg) no-repeat center / contain;
+}
+
+.support-icon {
+  mask: url(./imgs/help-box.svg) no-repeat center / contain;
+}
+
+.privacy-icon {
+  mask: url(./imgs/shield-check.svg) no-repeat center / contain;
+}
