@@ -128,7 +128,7 @@ body {
   margin-right: -0.5rem;
 }
 
-.logo-text {
+.logo-section a {
   font-size: 2rem;
   font-weight: 800;
 }
@@ -148,4 +148,8 @@ ul {
 
 .sidebar-links:active {
   color: oklch(1 0 0 / 30%);
+}
+
+.sidebar-links span {
+  background-color: currentColor;
 }
