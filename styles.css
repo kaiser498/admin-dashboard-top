@@ -46,6 +46,8 @@ body {
 .header {
   grid-area: 1 / 2 / 2 / 3;
   background-color: oklch(0.5555 0 0 / 50%);
+  display: grid;
+  grid-template-rows: repeat(2, 1fr);
 }
 
 .sidebar {
@@ -111,8 +113,7 @@ body {
   mask: url(./imgs/view-dashboard.svg) no-repeat center / contain;
 }
 
-.sidebar-links,
-.logo-section a {
+.sidebar-links {
   display: grid;
   grid-template-columns: 1fr 4fr;
   gap: 1.5rem;
@@ -136,15 +137,15 @@ ul {
   list-style-type: none;
 }
 
-a {
+.sidebar-links {
   text-decoration: none;
   color: oklch(1 0 0);
 }
 
-a:hover {
+.sidebar-links:hover {
   color: oklch(1 0 0 / 50%);
 }
 
-a:active{
+.sidebar-links:active {
   color: oklch(1 0 0 / 30%);
 }
