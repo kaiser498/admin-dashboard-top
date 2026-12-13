@@ -35,6 +35,7 @@
   padding: 0;
   box-sizing: border-box;
   font-family: "Rubik";
+  font-weight: 400;
 }
 
 body {
@@ -223,6 +224,29 @@ input#search:focus {
 }
 
 .upper-header > *,
+.search > *,
 .profile a > span {
   align-self: center;
+}
+
+.profile a {
+  text-decoration: none;
+  color: oklch(1 0 0);
+  font-size: 1.3rem;
+}
+
+.profile a > span:last-child {
+  font-weight: 800;
+}
+
+.profile a:hover {
+  color: oklch(0 0 0 / 40%);
+}
+
+.profile a:active {
+  color: oklch(0 0 0);
+}
+
+.profile-icon {
+  background-color: currentColor;
 }
