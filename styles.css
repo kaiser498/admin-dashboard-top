@@ -70,7 +70,7 @@ body {
   display: inline-block;
   height: 1.5rem;
   width: 1.5rem;
-  background-color: white;
+  background-color: oklch(1 0 0);
 }
 
 .sidebar-icons {
@@ -159,7 +159,7 @@ ul {
 
 .upper-header {
   display: grid;
-  grid-template-columns: 1fr max-content max-content;
+  grid-template-columns: 1fr repeat(2, max-content);
   gap: 3rem;
   padding: 1rem 3rem;
 }
@@ -247,4 +247,74 @@ input#search:focus {
 
 .profile-icon {
   background-color: currentColor;
+}
+
+.lower-header {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-content: center;
+}
+
+.lower-header-profile a {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: 1rem;
+  padding-left: 2rem;
+  text-decoration: none;
+  width: max-content;
+}
+
+.lower-header-profile > * {
+  align-self: center;
+}
+
+.greetings {
+  display: grid;
+  color: oklch(0.9875 0.0654 107.54);
+}
+
+.greetings > span:last-child {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.lower-header-profile a:hover span {
+  color: oklch(0.9875 0.0654 107.54 / 80%);
+}
+
+.lower-header-profile a:active span {
+  color: oklch(0.9875 0.0654 107.54 / 50%);
+}
+
+.greetings-profile-icon {
+  background-color: oklch(0.9875 0.0654 107.54);
+}
+
+.lower-header-profile a:hover .greetings-profile-icon {
+  background-color: oklch(0.9875 0.0654 107.54 / 80%);
+}
+
+.lower-header-profile a:active .greetings-profile-icon {
+  background-color: oklch(0.9875 0.0654 107.54 / 50%);
+}
+
+.lower-header-right {
+  align-content: center;
+}
+
+.workspace-links {
+  display: grid;
+  grid-template-columns: repeat(3, max-content);
+  gap: 5rem;
+  justify-content: center;
+}
+
+button#new,
+button#upload,
+button#share {
+  padding: 0.2rem 2rem;
+  border-radius: 1rem;
+  outline: none;
+  border: none;
+  font-size: 1rem;
 }
