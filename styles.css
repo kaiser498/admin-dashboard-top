@@ -64,11 +64,15 @@ body {
   background-color: oklch(0.8047 0 0 / 50%);
 }
 
-.sidebar-icons {
+.sidebar-icons,
+.upper-header-icon {
   display: inline-block;
   height: 1.5rem;
   width: 1.5rem;
   background-color: white;
+}
+
+.sidebar-icons {
   justify-self: end;
 }
 
@@ -157,36 +161,55 @@ ul {
 .upper-header {
   display: grid;
   grid-template-columns: 1fr max-content max-content;
-  background-color: beige;
   align-content: center;
+  gap: 3rem;
+  padding: 1rem 3rem;
 }
+
 .search-icon {
-  display: inline-block;
-  height: 1.5rem;
-  width: 1.5rem;
-  background-color: white;
   mask: url(./imgs/magnify.svg) no-repeat center / contain;
+  margin-top: 0.3rem;
 }
 
 .notification-icon {
-  display: inline-block;
-  height: 1.5rem;
-  width: 1.5rem;
-  background-color: white;
   mask: url(./imgs/bell-ring.svg) no-repeat center / contain;
 }
 
 .profile-icon {
-  display: inline-block;
-  height: 1.5rem;
-  width: 1.5rem;
-  background-color: white;
   mask: url(./imgs/face-man-profile.svg) no-repeat center / contain;
+}
+
+.search {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: 1.3rem;
 }
 
 input#search {
   width: 40vw;
-  border: 0.1rem solid grey;
+  border: none;
   border-radius: 1rem;
   padding: 0.2rem 1rem;
+  outline: none;
+  background-color: oklch(1 0 0 / 70%);
+  font-size: 1rem;
+}
+
+input#search:focus {
+  background-color: oklch(1 0 0 / 50%);
+  outline: 0.1rem solid oklch(0 0 0 / 20%);
+}
+
+.search-icon:hover,
+.notification-icon:hover {
+  background-color: oklch(0 0 0 / 40%);
+}
+
+.search-icon:active,
+.notification-icon:active {
+  background-color: oklch(0 0 0);
+}
+
+.profile {
+  margin-right: 5rem;
 }
