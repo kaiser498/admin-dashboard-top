@@ -11,12 +11,26 @@
   </head>
   <body>
     <div class="header">
-      <div class="upper-header"></div>
+      <div class="upper-header">
+        <div class="search">
+          <label for="search"><span class="search-icon"></span></label>
+          <input type="search" name="search" id="search" />
+        </div>
+        <div class="notification">
+          <a href="#"><span class="notification-icon"></span></a>
+        </div>
+        <div class="profile">
+          <a href="#">
+            <span class="profile-icon"></span>
+            <span class="profile-name">Lorem Ipsum</span>
+          </a>
+        </div>
+      </div>
       <div class="lower-header"></div>
     </div>
     <div class="sidebar">
       <div class="logo-section">
-        <a href="" class="sidebar-links">
+        <a href="#" class="sidebar-links">
           <span class="logo sidebar-icons"></span>
           Dashboard
         </a>
@@ -30,7 +44,8 @@
           </li>
           <li>
             <a href="#" class="sidebar-links"
-              ><span class="sidebar-icons profile-icon"></span>Profile</a
+              ><span class="sidebar-icons profile-link-icon"></span
+              >Profile</a
             >
           </li>
           <li>
