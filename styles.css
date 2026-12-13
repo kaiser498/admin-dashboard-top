@@ -125,6 +125,9 @@ body {
   font-size: 1.5rem;
   line-height: 2.5rem;
   align-items: center;
+  text-decoration: none;
+  color: oklch(1 0 0);
+  font-weight: 600;
 }
 
 .logo {
@@ -140,11 +143,6 @@ body {
 
 ul {
   list-style-type: none;
-}
-
-.sidebar-links {
-  text-decoration: none;
-  color: oklch(1 0 0);
 }
 
 .sidebar-links:hover {
@@ -236,7 +234,7 @@ input#search:focus {
 }
 
 .profile a > span:last-child {
-  font-weight: 800;
+  font-weight: 700;
 }
 
 .profile a:hover {
