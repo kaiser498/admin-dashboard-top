@@ -76,7 +76,7 @@ body {
   mask: url(./imgs/home.svg) no-repeat center / contain;
 }
 
-.profile-icon {
+.profile-link-icon {
   mask: url(./imgs/card-account-details-outline.svg) no-repeat center /
     contain;
 }
@@ -152,4 +152,41 @@ ul {
 
 .sidebar-links span {
   background-color: currentColor;
+}
+
+.upper-header {
+  display: grid;
+  grid-template-columns: 1fr max-content max-content;
+  background-color: beige;
+  align-content: center;
+}
+.search-icon {
+  display: inline-block;
+  height: 1.5rem;
+  width: 1.5rem;
+  background-color: white;
+  mask: url(./imgs/magnify.svg) no-repeat center / contain;
+}
+
+.notification-icon {
+  display: inline-block;
+  height: 1.5rem;
+  width: 1.5rem;
+  background-color: white;
+  mask: url(./imgs/bell-ring.svg) no-repeat center / contain;
+}
+
+.profile-icon {
+  display: inline-block;
+  height: 1.5rem;
+  width: 1.5rem;
+  background-color: white;
+  mask: url(./imgs/face-man-profile.svg) no-repeat center / contain;
+}
+
+input#search {
+  width: 40vw;
+  border: 0.1rem solid grey;
+  border-radius: 1rem;
+  padding: 0.2rem 1rem;
 }
