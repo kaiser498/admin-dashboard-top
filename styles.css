@@ -503,3 +503,7 @@ h3 {
   color: oklch(0 0 0 / 60%);
   font-weight: 600;
 }
+
+#trending-section {
+  padding-top: 0.5rem;
+}
