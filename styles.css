@@ -317,4 +317,17 @@ button#share {
   outline: none;
   border: none;
   font-size: 1rem;
+  background-color: oklch(95.213% 0.00011 271.152);
+}
+
+button#new:hover,
+button#upload:hover,
+button#share:hover {
+  background-color: oklch(95.213% 0.00011 271.152 / 80%);
+}
+
+button#new:active,
+button#upload:active,
+button#share:active {
+  background-color: oklch(95.213% 0.00011 271.152 / 50%);
 }
