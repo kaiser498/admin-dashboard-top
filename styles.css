@@ -161,7 +161,6 @@ ul {
 .upper-header {
   display: grid;
   grid-template-columns: 1fr max-content max-content;
-  align-content: center;
   gap: 3rem;
   padding: 1rem 3rem;
 }
@@ -177,6 +176,8 @@ ul {
 
 .profile-icon {
   mask: url(./imgs/face-man-profile.svg) no-repeat center / contain;
+  height: 3rem;
+  width: 3rem;
 }
 
 .search {
@@ -189,10 +190,11 @@ input#search {
   width: 40vw;
   border: none;
   border-radius: 1rem;
-  padding: 0.2rem 1rem;
   outline: none;
   background-color: oklch(1 0 0 / 70%);
   font-size: 1rem;
+  height: max-content;
+  padding: 0.4rem 1rem;
 }
 
 input#search:focus {
@@ -212,4 +214,15 @@ input#search:focus {
 
 .profile {
   margin-right: 5rem;
+}
+
+.profile a {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: 1rem;
+}
+
+.upper-header > *,
+.profile a > span {
+  align-self: center;
 }
