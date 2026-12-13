@@ -358,6 +358,7 @@ div#project-section {
 }
 
 h2 {
+  font-size: 1.5rem;
   font-weight: 700;
   color: oklch(0 0 0 / 60%);
 }
@@ -428,4 +429,53 @@ h3 {
 .watch-icon:active,
 .fork-icon:active {
   background-color: oklch(0 0 0 / 40%);
+}
+
+#announcement-section,
+#trending-section {
+  padding-left: 2rem;
+}
+
+#announcement-section > div,
+#trending-section > div {
+  margin-top: 1rem;
+  background-color: oklch(1 0 0 / 60%);
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+
+#announcement-section > div > * {
+  border-bottom: 0.1rem solid oklch(0 0 0 / 50%);
+  padding: 0.4rem 0;
+}
+
+#announcement-section > div > section > a {
+  text-decoration: none;
+  color: oklch(0 0 0 / 50%);
+}
+
+#announcement-section > div > * > a > * {
+  padding: 0 0.2rem 0;
+}
+
+#announcement-section > div > * > a > p {
+  font-size: 0.8rem;
+}
+
+#announcement-section > div > section:hover {
+  border-radius: 0.5rem;
+  background-color: oklch(1 0 0 / 50%);
+}
+
+#announcement-section > div > section:active {
+  border-radius: 0.5rem;
+  background-color: oklch(1 0 0 / 80%);
+}
+
+.trending-icon {
+  display: inline-block;
+  height: 1.5rem;
+  width: 1.5rem;
+  background-color: oklch(0 0 0 / 50%);
+  mask: url(./imgs/face-woman-profile.svg) no-repeat center / contain;
 }
