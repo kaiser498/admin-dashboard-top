@@ -331,3 +331,101 @@ button#upload:active,
 button#share:active {
   background-color: oklch(95.213% 0.00011 271.152 / 50%);
 }
+
+.content {
+  display: grid;
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-columns: repeat(4, 1fr);
+  padding: 1.5rem;
+}
+
+#project-section {
+  grid-area: 1 / 1 / 3 /4;
+  gap: 1rem;
+}
+
+#announcement-section {
+  grid-area: 1 / 4 / 2 /5;
+}
+
+#trending-section {
+  grid-area: 2 / 4 / 3 / 5;
+}
+
+div#project-section {
+  display: grid;
+  grid-template-rows: max-content 1fr;
+}
+
+h2 {
+  font-weight: 700;
+  color: oklch(0 0 0 / 60%);
+}
+
+h3 {
+  font-weight: 600;
+  color: oklch(0 0 0 / 60%);
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.project {
+  background-color: oklch(1 0 0 / 50%);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  border-left: 0.4rem solid oklab(88.67699999999999% -0.01694 0.18133);
+  position: relative;
+}
+
+.project p {
+  color: oklch(0 0 0 / 60%);
+  font-size: 0.9rem;
+  word-spacing: 0.2rem;
+  width: 90%;
+  padding-top: 0.5rem;
+}
+
+.project-work-links {
+  position: absolute;
+  bottom: 0.5rem;
+  right: 2rem;
+}
+
+.favorite-icon,
+.watch-icon,
+.fork-icon {
+  display: inline-block;
+  height: 1.2rem;
+  width: 1.2rem;
+  background-color: oklch(0 0 0 / 80%);
+  padding-left: 2rem;
+}
+
+.favorite-icon {
+  mask: url(./imgs/star-plus-outline.svg) no-repeat center / contain;
+}
+
+.watch-icon {
+  mask: url(./imgs/eye-plus-outline.svg) no-repeat center / contain;
+}
+
+.fork-icon {
+  mask: url(./imgs/source-fork.svg) no-repeat center / contain;
+}
+
+.favorite-icon:hover,
+.watch-icon:hover,
+.fork-icon:hover {
+  background-color: oklch(0 0 0 / 60%);
+}
+
+.favorite-icon:active,
+.watch-icon:active,
+.fork-icon:active {
+  background-color: oklch(0 0 0 / 40%);
+}
