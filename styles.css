@@ -462,20 +462,44 @@ h3 {
   font-size: 0.8rem;
 }
 
-#announcement-section > div > section:hover {
+#announcement-section > div > section:hover,
+#trending-section > div > section:hover {
   border-radius: 0.5rem;
   background-color: oklch(1 0 0 / 50%);
 }
 
-#announcement-section > div > section:active {
+#announcement-section > div > section:active,
+#trending-section > div > section:active {
   border-radius: 0.5rem;
   background-color: oklch(1 0 0 / 80%);
 }
 
 .trending-icon {
   display: inline-block;
-  height: 1.5rem;
-  width: 1.5rem;
+  height: 2rem;
+  width: 2rem;
   background-color: oklch(0 0 0 / 50%);
   mask: url(./imgs/face-woman-profile.svg) no-repeat center / contain;
+}
+
+#trending-section > div > section > a {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 1rem;
+  text-decoration: none;
+  margin-bottom: 1rem;
+}
+
+#trending-section > div > section > a > p {
+  display: grid;
+}
+
+#trending-section > div > section > a > p > span:last-child {
+  color: oklch(0 0 0 / 50%);
+  font-size: 0.8rem;
+}
+
+#trending-section > div > section > a > p > span:first-child {
+  color: oklch(0 0 0 / 60%);
+  font-weight: 600;
 }
